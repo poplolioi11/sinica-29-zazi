@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the specific version and its source witness."
+type: dataset
+title: "京傳新刊素翁鰲頭雜字附詩柬活套便覽(1586;Bodleian Sinica 29) / Jing chuan xin kan suo weng ao tou za zi fu shi jian huo tao bian lan [Classified vocabulary and letter-writing forms]: Transcription dataset"
+version: "v0.1.2"
+authors:
+  - family-names: "Chu"
+    given-names: "Chen-Yu"
+    orcid: "https://orcid.org/0009-0003-9738-6914"
+url: "https://doi.org/10.5281/zenodo.23299557"

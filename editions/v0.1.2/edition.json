@@ -1,0 +1,17 @@
+{
+  "title": "京傳新刊素翁鰲頭雜字附詩柬活套便覽",
+  "series": "10.5281/zenodo.23299557",
+  "version": "v0.1.2",
+  "source_doi": "10.5281/zenodo.23299558",
+  "source_zip_sha256": "8832aee979bc176a29fdd725dd73b58ad87a2e71d73316bde5d32b1606912bdd",
+  "source_document_sha256": "818e3e640cd53df3896550497937a0ccd604d1f9d4cbf4e9ab11a22eb03793be",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 8,
+  "pending": 3,
+  "units": 734,
+  "pages": 32,
+  "characters": 5792
+}

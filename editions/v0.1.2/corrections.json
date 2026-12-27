@@ -1,0 +1,267 @@
+{
+  "title": "京傳新刊素翁鰲頭雜字附詩柬活套便覽",
+  "series": "10.5281/zenodo.23299557",
+  "version": "v0.1.2",
+  "source_doi": "10.5281/zenodo.23299558",
+  "source_zip_sha256": "8832aee979bc176a29fdd725dd73b58ad87a2e71d73316bde5d32b1606912bdd",
+  "source_document_sha256": "818e3e640cd53df3896550497937a0ccd604d1f9d4cbf4e9ab11a22eb03793be",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "27ee26fa4a462946758abd18a1b97a8cadf3914b31f026a24597e200804b9c32",
+      "page": 17,
+      "unit": "c17-lower-l04",
+      "position": {
+        "old": [
+          6,
+          7
+        ],
+        "new": [
+          6,
+          7
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "烏",
+      "after": "葛",
+      "alternative": null,
+      "evidence": "脂下可辨獨立艸頭、日和下部勹，與烏的起筆和末點不合。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C002",
+      "source_image_sha256": "62286be9e275305e0c04b0aa92a828df3e421ef33d2b4d252cfdbe38c755d2ae",
+      "page": 11,
+      "unit": "c11-lower-l08",
+      "position": {
+        "old": [
+          0,
+          1
+        ],
+        "new": [
+          0,
+          1
+        ]
+      },
+      "decision": "待核，保留前版",
+      "kind": "待核",
+      "before": "茭",
+      "after": "茭",
+      "alternative": "葱",
+      "evidence": "白上底見心，草頭下的連筆未能確分匆與其他構形。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C003",
+      "source_image_sha256": "62286be9e275305e0c04b0aa92a828df3e421ef33d2b4d252cfdbe38c755d2ae",
+      "page": 11,
+      "unit": "c11-lower-l08",
+      "position": {
+        "old": [
+          8,
+          9
+        ],
+        "new": [
+          8,
+          9
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "波",
+      "after": "菠",
+      "alternative": null,
+      "evidence": "菜字末筆下另有兩組獨立艸頭筆畫，連下方波形。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C004",
+      "source_image_sha256": "abaeb8890eb682e4faec6acc0315d116c9710c52ae8a303748337a9d16501ecd",
+      "page": 15,
+      "unit": "c15-lower-l03",
+      "position": {
+        "old": [
+          10,
+          11
+        ],
+        "new": [
+          10,
+          11
+        ]
+      },
+      "decision": "待核，保留前版",
+      "kind": "待核",
+      "before": "爪",
+      "after": "爪",
+      "alternative": "瓜",
+      "evidence": "甲上字中豎下有斜線與外撇相接，未見獨立點筆，爪瓜仍難分。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C005",
+      "source_image_sha256": "8a59ffcdf369460b2bb1b81588931f7313a0ebbbab184a2d5a6418ba3059b2c7",
+      "page": 19,
+      "unit": "c19-lower-l03",
+      "position": {
+        "old": [
+          1,
+          2
+        ],
+        "new": [
+          1,
+          2
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "枯",
+      "after": "裙",
+      "alternative": null,
+      "evidence": "草下字左有衣旁斜折，右件上尹下口，合裙。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C006",
+      "source_image_sha256": "8a59ffcdf369460b2bb1b81588931f7313a0ebbbab184a2d5a6418ba3059b2c7",
+      "page": 19,
+      "unit": "c19-lower-l03",
+      "position": {
+        "old": [
+          6,
+          7
+        ],
+        "new": [
+          6,
+          7
+        ]
+      },
+      "decision": "待核，保留前版",
+      "kind": "待核",
+      "before": "孤",
+      "after": "孤",
+      "alternative": "狐",
+      "evidence": "瓜左上折下鉤，中間一長斜筆仍似子旁，未能確認犭。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C007",
+      "source_image_sha256": "8a59ffcdf369460b2bb1b81588931f7313a0ebbbab184a2d5a6418ba3059b2c7",
+      "page": 19,
+      "unit": "c19-lower-l03",
+      "position": {
+        "old": [
+          8,
+          9
+        ],
+        "new": [
+          8,
+          9
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "耜",
+      "after": "爬",
+      "alternative": null,
+      "evidence": "鋤形上字左為爪形長捺，右上有巴的框和彎尾，與下方爬同構。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C008",
+      "source_image_sha256": "8a59ffcdf369460b2bb1b81588931f7313a0ebbbab184a2d5a6418ba3059b2c7",
+      "page": 19,
+      "unit": "c19-lower-l03",
+      "position": {
+        "old": [
+          11,
+          12
+        ],
+        "new": [
+          11,
+          12
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "杓",
+      "after": "扒",
+      "alternative": null,
+      "evidence": "下方爬後左直鉤帶挑，右為分離的八，無內點外鉤的勺形。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C009",
+      "source_image_sha256": "5f610147643196d9f3e8e962893e4b40ddc9262a31b69b24dd2f40bfac218e7f",
+      "page": 21,
+      "unit": "c21-lower-l06",
+      "position": {
+        "old": [
+          3,
+          4
+        ],
+        "new": [
+          3,
+          4
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "魷",
+      "after": "魮",
+      "alternative": null,
+      "evidence": "鱸下魚旁右有長短兩直筆及橫挑，底向右折，為比形。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C010",
+      "source_image_sha256": "5f610147643196d9f3e8e962893e4b40ddc9262a31b69b24dd2f40bfac218e7f",
+      "page": 21,
+      "unit": "c21-lower-l06",
+      "position": {
+        "old": [
+          9,
+          10
+        ],
+        "new": [
+          9,
+          10
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "魷",
+      "after": "鮎",
+      "alternative": null,
+      "evidence": "黑下魚旁右上豎有右伸短橫，下另成口，合占形。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C011",
+      "source_image_sha256": "ca52997d4a81d7fd850d8b82d60ceac91b68b908131c467645348578fb992663",
+      "page": 28,
+      "unit": "c28-lower-l08",
+      "position": {
+        "old": [
+          10,
+          11
+        ],
+        "new": [
+          10,
+          11
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "辛",
+      "after": "苦",
+      "alternative": null,
+      "evidence": "楚上字有草頭、橫豎相交的十及下口，合苦。",
+      "review": "AI 定點回看，未經真人校訂"
+    }
+  ]
+}
